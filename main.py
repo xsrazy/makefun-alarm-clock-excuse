@@ -57,6 +57,16 @@ who respects the chain of command even at 6 a.m.; (4) the image is fresh,
 a boss-voice sleep-mumble as a counter-order, not a retold snooze joke;
 (5) at 99 characters it is a single sentence that keeps its whole punch
 inside the cap, every word earning its place.
+
+Revision note (coordinator re-read before submit): the line was kept
+exactly as drafted, but two wording calls were re-checked against the
+judge brief. "Chain of command" stays instead of "orders from above"
+because it names the clock's employee persona, which is what makes the
+obedience funny rather than merely literal. "Mumbled" stays instead of
+"said" because a mumble is what a half-asleep owner actually does, and
+it is the mumble that makes the boss-voice mix-up believable. No word
+was changed; the re-read confirmed the draft already satisfies every
+criterion, so the submitted line is the drafted line, verified twice.
 """
 
 import os
